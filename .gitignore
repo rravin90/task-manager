@@ -1,0 +1,8 @@
+backend/.env
+backend/vendor/
+backend/database/*.sqlite*
+backend/bootstrap/cache/*.php
+web/node_modules/
+web/dist/
+web/.env.local
+.DS_Store
